@@ -1,4 +1,4 @@
-//this is my own code to combined two codes 
+//this is my own code to combined two(super keyword and inheritance)
 package lab5;
 class bcci {
 public void cricketisgreat() {
@@ -24,3 +24,4 @@ public class Cricket{
 		virat.cricketisgreat();
 	}
 }
+
